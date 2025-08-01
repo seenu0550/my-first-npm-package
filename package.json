@@ -1,0 +1,20 @@
+{
+  "name": "my-first-npm-package",
+  "version": "1.0.0",
+  "description": "My first package",
+  "homepage": "https://github.com/seenu0550/my-first-npm-package#readme",
+  "bugs": {
+    "url": "https://github.com/seenu0550/my-first-npm-package/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/seenu0550/my-first-npm-package.git"
+  },
+  "license": "ISC",
+  "author": "jai sai srinivas",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
